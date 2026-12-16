@@ -22,6 +22,11 @@ JavaScript, MapLibre GL, GraphQL and GitHub Actions.
 **[Animated product landing page](https://github.com/lukinas1417/landing-demo)** ([demo](https://lukinas1417.github.io/landing-demo/)):
 a sales page for a fictional product with a lead-capture API. React, GSAP, Express, MongoDB and Nodemailer.
 
+## Open source
+
+Documentation contribution merged into [Knolo](https://github.com/HiveForensics-AI/knolo-core): the policy file of its
+MCP package and how it is pinned ([commit](https://github.com/HiveForensics-AI/knolo-core/commit/e554bff)).
+
 ## Stack
 
 JavaScript · TypeScript · Node.js · React · Tailwind CSS · PHP · Flutter · Python · C++ · PostgreSQL · Supabase · Docker · AWS
